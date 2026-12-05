@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.9.3.1"
+  version: "0.9.4"
   python_min: "3.14"
 
 package:
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/o/octavius/octavius-${{ version }}.tar.gz
-  sha256: 914cac02fadc1ef198f81940aa8a264571b75efebb604d76a098f50a61aadb3c
+  sha256: 18acc31446d4686711013ce54cf9cf0aa628be58b66f24e4ec8d1979771dc3bc
 
 build:
   number: 0
